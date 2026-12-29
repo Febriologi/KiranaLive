@@ -9,7 +9,7 @@ workflows:
       vars:
         SCHEME_NAME: "KiranaLive"
         PROJECT_FILE: "KiranaLive.xcodeproj"
-        CONFIGURATION: "Release"
+        CONFIGURATION: "Debug"
 
     scripts:
       - name: Install XcodeGen
