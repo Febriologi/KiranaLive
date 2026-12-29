@@ -7,7 +7,7 @@ options:
 packages:
   HaishinKit:
     url: https://github.com/shogo4405/HaishinKit.swift.git
-    exact: 1.9.9
+    exactVersion: "1.9.9"
 
 targets:
   KiranaLive:
