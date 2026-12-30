@@ -103,9 +103,13 @@ final class StreamManager: ObservableObject {
     }
     
     func toggleMute() {
-        isMuted.toggle()
-        rtmpStream.audioSettings.muted = isMuted
+    isMuted.toggle()
+    if isMuted {
+        rtmpStream.attachAudio(nil)
+    } else {
+        rtmpStream.attachAudio(AVCaptureDevice.default(for: .audio))
     }
+}
     
     func startStream() {
         guard !streamKey.isEmpty else {
