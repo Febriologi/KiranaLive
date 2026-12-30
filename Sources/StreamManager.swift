@@ -104,7 +104,7 @@ final class StreamManager: ObservableObject {
     
     func toggleMute() {
         isMuted.toggle()
-        rtmpStream.hasAudio = !isMuted
+        rtmpStream.audioSettings.muted = isMuted
     }
     
     func startStream() {
