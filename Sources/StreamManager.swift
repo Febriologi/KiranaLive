@@ -201,12 +201,5 @@ struct WebOverlayView: UIViewRepresentable {
         }
     }
 }
-```[cite: 8]
 
-### Yang sudah beres di kode di atas
-* `Int(bitrate)` sudah sesuai dengan tipe data `Int` pada `HaishinKit 1.9.9`[cite: 7, 8].
-* `rtmpStream.hasAudio = !isMuted` menggantikan `audioSettings.muted`[cite: 7, 8].
-* `_ = rtmpStream.registerVideoEffect(overlayEffect)` menghilangkan *warning* hasil tidak terpakai[cite: 7, 8].
-* `struct WebOverlayView` sudah lengkap dengan `makeCoordinator()`, `makeUIView()`, `updateUIView()`, `dismantleUIView()`, dan `Coordinator` untuk mengambil snapshot overlay setiap 0,25 detik.
 
-Jika sebelumnya di bagian bawah `StreamManager.swift` asli Anda tidak ada `struct ContentView`, tinggal *commit & push* file ini ke repo lalu jalankan ulang build di Codemagic. Kalau masih ada `struct` lain (seperti `ContentView` dengan `NavigationStack`) di file terpisah, pastikan `NavigationStack` diubah menjadi `NavigationView` agar cocok dengan target iOS 15.0[cite: 7].
